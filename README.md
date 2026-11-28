@@ -86,6 +86,13 @@ I'm open to **AI Software Engineer**, **Full-Stack Engineer** and **Software Eng
   <img src="assets/h-stats-light.svg" alt="06 Activity. On GitHub." width="100%">
 </picture>
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lamii21/lamii21/output/snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/lamii21/lamii21/output/snake-light.svg" alt="Contribution grid" width="100%">
+</picture>
+
+<br>
+
 <p>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=lamii21&show_icons=true&include_all_commits=true&count_private=true&bg_color=1C1815&title_color=C97F89&text_color=F2EDE7&icon_color=8A807A&border_color=3A342C&border_radius=16">

@@ -1,0 +1,35 @@
+name: Contribution grid
+
+on:
+  schedule:
+    - cron: "23 2 * * *"   # every day
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [".github/workflows/snake.yml"]
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Draw contribution grid in portfolio colors
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake-dark.svg?color_snake=#E5A3AD&color_dots=#2A241D,#5A3A42,#8A4F5A,#B76E79,#E5A3AD
+            dist/snake-light.svg?color_snake=#8E4A55&color_dots=#EFE8DD,#E5C1C5,#D497A0,#B76E79,#8E4A55
+
+      - name: Publish to the output branch
+        run: |
+          cd dist
+          git init -q -b output
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add .
+          git commit -q -m "Update contribution grid"
+          git push -q -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" output
