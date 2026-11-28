@@ -5,11 +5,11 @@
 </picture>
 
 <p align="center">
-  <a href="https://portfolio-taupe-pi-qe26p9cupf.vercel.app/">Portfolio</a>
-  &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/lamiae-eljabri-42b092254">LinkedIn</a>
-  &nbsp;·&nbsp;
-  <a href="mailto:lamiaeeljabri00@gmail.com">Email</a>
+<a href="https://portfolio-taupe-pi-qe26p9cupf.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-portfolio-dark.svg"><img src="assets/btn-portfolio-light.svg" alt="Portfolio" height="48"></picture></a>
+&nbsp;
+<a href="https://www.linkedin.com/in/lamiae-eljabri-42b092254"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-linkedin-dark.svg"><img src="assets/btn-linkedin-light.svg" alt="LinkedIn" height="48"></picture></a>
+&nbsp;
+<a href="mailto:lamiaeeljabri00@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-email-dark.svg"><img src="assets/btn-email-light.svg" alt="Email: lamiaeeljabri00@gmail.com" height="48"></picture></a>
 </p>
 
 <br>
