@@ -7,7 +7,7 @@
 <p align="center">
 <a href="https://portfolio-taupe-pi-qe26p9cupf.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-portfolio-dark.svg"><img src="assets/btn-portfolio-light.svg" alt="Portfolio" height="48"></picture></a>
 &nbsp;
-<a href="https://www.linkedin.com/in/lamiae-eljabri-42b092254"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-linkedin-dark.svg"><img src="assets/btn-linkedin-light.svg" alt="LinkedIn" height="48"></picture></a>
+<a href="https://www.linkedin.com/in/lamiae-eljabri"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-linkedin-dark.svg"><img src="assets/btn-linkedin-light.svg" alt="LinkedIn" height="48"></picture></a>
 &nbsp;
 <a href="mailto:lamiaeeljabri00@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-email-dark.svg"><img src="assets/btn-email-light.svg" alt="Email: lamiaeeljabri00@gmail.com" height="48"></picture></a>
 </p>
@@ -24,7 +24,7 @@ I'm a Software Engineering student at **EMSI** (DDSI track, class of 2027), and 
 
 Most of my work sits where machine learning meets real software. I like computer vision, explainable AI and LLM tools where the model is only one part of the system, and the logic around it stays deterministic, tested and easy to audit.
 
-I'm open to **AI Software Engineer**, **Full-Stack Engineer** and **Software Engineer** roles from 2027.
+I'm looking for a **6-month end-of-studies internship (PFE) from February 1, 2027**, as an AI Software Engineer, Full-Stack Engineer or Software Engineer.
 
 <br>
 
@@ -37,7 +37,7 @@ I'm open to **AI Software Engineer**, **Full-Stack Engineer** and **Software Eng
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/experience-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/experience-light.svg">
-  <img src="assets/experience-light.svg" alt="Experience: Yazaki Morocco, engineering intern, July to August 2025. YZY DigiTech Technologies, full-stack intern, 2026. EMSI, engineering degree, 2022 to 2027." width="100%">
+  <img src="assets/experience-light.svg" alt="Experience: Yzy Digital Technologies, software engineering intern, July to August 2026. Yazaki Morocco, data analyst intern in the quality department, July to August 2025. EMSI Rabat, engineering degree, 2022 to 2027." width="100%">
 </picture>
 
 <picture>
