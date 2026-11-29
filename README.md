@@ -37,7 +37,7 @@ I'm looking for a **6-month end-of-studies internship (PFE) from February 1, 202
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/experience-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/experience-light.svg">
-  <img src="assets/experience-light.svg" alt="Experience: Yzy Digital Technologies, software engineering intern, July to August 2026. Yazaki Morocco, data analyst intern in the quality department, July to August 2025. EMSI Rabat, engineering degree, 2022 to 2027." width="100%">
+  <img src="assets/experience-light.svg" alt="Experience: Yzy Digital Technologies, software engineering intern, July to September 2026. Yazaki Morocco, data analyst intern in the quality department, July to August 2025. EMSI Rabat, engineering degree, 2022 to 2027." width="100%">
 </picture>
 
 <picture>
