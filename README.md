@@ -5,7 +5,7 @@
 </picture>
 
 <p align="center">
-<a href="https://portfolio-taupe-pi-qe26p9cupf.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-portfolio-dark.svg"><img src="assets/btn-portfolio-light.svg" alt="Portfolio" height="48"></picture></a>
+<a href="https://lamiae-eljabri.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-portfolio-dark.svg"><img src="assets/btn-portfolio-light.svg" alt="Portfolio" height="48"></picture></a>
 &nbsp;
 <a href="https://www.linkedin.com/in/lamiae-eljabri"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-linkedin-dark.svg"><img src="assets/btn-linkedin-light.svg" alt="LinkedIn" height="48"></picture></a>
 &nbsp;
