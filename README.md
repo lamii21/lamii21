@@ -95,8 +95,8 @@ I'm looking for a **6-month end-of-studies internship (PFE) from February 1, 202
 
 <p>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=lamii21&show_icons=true&include_all_commits=true&count_private=true&bg_color=1C1815&title_color=C97F89&text_color=F2EDE7&icon_color=8A807A&border_color=3A342C&border_radius=16">
-  <img src="https://github-readme-stats.vercel.app/api?username=lamii21&show_icons=true&include_all_commits=true&count_private=true&bg_color=F8F4EE&title_color=B76E79&text_color=2D2A26&icon_color=9A9087&border_color=E8E2D7&border_radius=16" alt="GitHub stats" height="170">
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=lamii21&show_icons=true&count_private=true&bg_color=1C1815&title_color=C97F89&text_color=F2EDE7&icon_color=8A807A&border_color=3A342C&border_radius=16">
+  <img src="https://github-readme-stats.vercel.app/api?username=lamii21&show_icons=true&count_private=true&bg_color=F8F4EE&title_color=B76E79&text_color=2D2A26&icon_color=9A9087&border_color=E8E2D7&border_radius=16" alt="GitHub stats" height="170">
 </picture>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=lamii21&layout=compact&langs_count=8&bg_color=1C1815&title_color=C97F89&text_color=F2EDE7&icon_color=8A807A&border_color=3A342C&border_radius=16">
